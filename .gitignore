@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+supabase/.env.local
+*.key
+*.pem
+Config.xcconfig
+
+# Supabase local
+supabase/.branches
+supabase/.temp
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Node / Deno tooling
+node_modules/
+npm-debug.log*
